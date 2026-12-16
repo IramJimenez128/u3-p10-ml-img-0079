@@ -1,6 +1,7 @@
 # UIII Act 10 continua aprendizaje supervisado 
 #### Iram Jimenez NC = 0079
 #### NL = 31, datos_diabetes
+![alt text](image-6.png)
 ## 1 Simulación del Dataset (Etiquetado vs. No Etiquetado)
 ![alt text](image.png)
 ## 2 Creacion del archivo csv
